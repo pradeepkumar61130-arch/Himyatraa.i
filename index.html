@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HIMyatraa Tours & Travels</title>
+
+<style>
+body{margin:0;font-family:Arial,sans-serif;background:#f4f4f4;scroll-behavior:smooth;}
+header{
+height:100vh;
+background:linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)), url('https://source.unsplash.com/1600x900/?himalayas');
+background-size:cover;
+background-position:center;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+color:white;
+text-align:center;
+padding:0 20px;
+}
+header h1{font-size:3rem;margin-bottom:15px;}
+header p{font-size:1.5rem;margin-bottom:20px;}
+header .btn{padding:15px 30px;background:#ff7b00;color:white;border-radius:30px;text-decoration:none;transition:0.3s;}
+header .btn:hover{background:#e65c00;}
+
+nav{background:#1e3799;padding:10px;text-align:center;}
+nav a{color:white;margin:0 15px;text-decoration:none;font-weight:bold;}
+
+section{padding:40px 20px;text-align:center;}
+h2{color:#0a3d62;margin-bottom:30px;}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;margin-top:30px;}
+.card{background:white;border-radius:10px;box-shadow:0 5px 15px rgba(0,0,0,0.1);overflow:hidden;transition:0.3s;}
+.card:hover{transform:scale(1.05);}
+.card img{width:100%;height:200px;object-fit:cover;}
+.card-content{padding:15px;}
+.card h3{margin:0;color:#0a3d62;}
+.card p{font-size:14px;color:#555;margin-top:8px;}
+
+/* Why Choose */
+.why-choose{background:#f0f8ff;padding:40px 20px;border-radius:15px;margin:30px 0;font-size:18px;text-align:center;color:#0a3d62;box-shadow:0 5px 15px rgba(0,0,0,0.1);}
+
+/* Buttons */
+.whatsapp{position:fixed;bottom:20px;right:20px;background:#25D366;color:white;padding:15px;border-radius:50%;font-size:20px;text-decoration:none;box-shadow:0 5px 10px rgba(0,0,0,0.3);}
+.call{position:fixed;bottom:80px;right:20px;background:#e84118;color:white;padding:15px;border-radius:50%;font-size:20px;text-decoration:none;box-shadow:0 5px 10px rgba(0,0,0,0.3);}
+
+footer{background:#0a3d62;color:white;padding:20px;margin-top:40px;}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Welcome to HIMyatraa Tours & Travels</h1>
+<p>Luxury & Affordable Uttarakhand Tours</p>
+<a href="#contact" class="btn">Book Your Trip</a>
+</header>
+
+<nav>
+<a href="#destinations">Destinations</a>
+<a href="#chardham">Chardham Yatra</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<!-- Why Choose -->
+<section id="why-choose">
+<h2>Why Choose HIMyatraa.in?</h2>
+<div class="why-choose">
+<p>Best luxury & affordable tours, one and only travel service covering all of Uttarakhand!</p>
+</div>
+</section>
+
+<!-- Chardham Yatra -->
+<section id="chardham">
+<h2>Chardham Yatra</h2>
+<p>Experience the spiritual journey across Kedarnath, Badrinath, Gangotri, Yamunotri with comfortable luxury tours, hotels available nearby.</p>
+<div class="grid">
+<div class="card"><img src="https://source.unsplash.com/600x400/?kedarnath&sig=1"><div class="card-content"><h3>Kedarnath</h3><p>Sacred Shiva temple. Hotels available. Best time: May–Oct.</p></div></div>
+<div class="card"><img src="https://source.unsplash.com/600x400/?badrinath&sig=2"><div class="card-content"><h3>Badrinath</h3><p>Famous Vishnu temple. Hotels available. Best time: May–Oct.</p></div></div>
+<div class="card"><img src="https://source.unsplash.com/600x400/?gangotri&sig=3"><div class="card-content"><h3>Gangotri</h3><p>Origin of River Ganga. Hotels nearby. Best time: May–Oct.</p></div></div>
+<div class="card"><img src="https://source.unsplash.com/600x400/?yamunotri&sig=4"><div class="card-content"><h3>Yamunotri</h3><p>Source of River Yamuna. Hotels nearby. Best time: May–Oct.</p></div></div>
+</div>
+</section>
+
+<!-- 40 Destinations -->
+<section id="destinations">
+<h2>40 Beautiful Destinations of Uttarakhand</h2>
+<div class="grid">
+
+<script>
+const places = [
+{name:"Kedarnath", desc:"Sacred Shiva temple. Hotels available. Best time: May–Oct."},
+{name:"Badrinath", desc:"Famous Vishnu temple. Hotels available. Best time: May–Oct."},
+{name:"Gangotri", desc:"Origin of River Ganga. Hotels available. Best time: May–Oct."},
+{name:"Yamunotri", desc:"Source of River Yamuna. Hotels available. Best time: May–Oct."},
+{name:"Haridwar", desc:"Holy city famous for Ganga Aarti. Hotels available."},
+{name:"Rishikesh", desc:"Yoga capital & river rafting hub. Hotels available."},
+{name:"Nainital", desc:"Beautiful lake city surrounded by hills. Hotels available."},
+{name:"Mussoorie", desc:"Queen of Hills with scenic views. Hotels available."},
+{name:"Auli", desc:"India’s famous skiing destination. Hotels available."},
+{name:"Jim Corbett", desc:"Famous national park for tiger safari. Hotels available."},
+{name:"Chopta", desc:"Mini Switzerland of India. Hotels available."},
+{name:"Tungnath", desc:"Highest Shiva temple in the world. Hotels available."},
+{name:"Deoria Tal", desc:"Lake with Himalayan reflection views. Hotels available."},
+{name:"Munsiyari", desc:"Gateway to Panchachuli peaks. Hotels available."},
+{name:"Kanatal", desc:"Peaceful hill station near Mussoorie. Hotels available."},
+{name:"Chakrata", desc:"Quiet hill town with waterfalls. Hotels available."},
+{name:"Dhanaulti", desc:"Eco park and peaceful retreat. Hotels available."},
+{name:"Ranikhet", desc:"Army town with scenic beauty. Hotels available."},
+{name:"Almora", desc:"Cultural hill town of Kumaon. Hotels available."},
+{name:"Kausani", desc:"Panoramic Himalayan sunset views. Hotels available."},
+{name:"Valley of Flowers", desc:"UNESCO flower valley. Hotels available."},
+{name:"Hemkund Sahib", desc:"Sacred Sikh pilgrimage lake. Hotels available."},
+{name:"Pithoragarh", desc:"Little Kashmir of Uttarakhand. Hotels available."},
+{name:"Binsar", desc:"Wildlife sanctuary & mountain views. Hotels available."},
+{name:"Lansdowne", desc:"Peaceful cantonment hill station. Hotels available."},
+{name:"Tehri Lake", desc:"Famous for water sports & dam. Hotels available."},
+{name:"Bhimtal", desc:"Lake town near Nainital. Hotels available."},
+{name:"Sattal", desc:"Group of seven freshwater lakes. Hotels available."},
+{name:"Khirsu", desc:"Hidden gem with snow views. Hotels available."},
+{name:"Panch Kedar", desc:"Five sacred Shiva temples trek. Hotels available."},
+{name:"Gaumukh", desc:"Source glacier of River Ganga. Hotels available."},
+{name:"Kedarkantha", desc:"Popular winter trekking peak. Hotels available."},
+{name:"Roopkund", desc:"Mystery skeleton lake trek. Hotels available."},
+{name:"Harsil", desc:"Beautiful apple valley near Gangotri. Hotels available."},
+{name:"Uttarkashi", desc:"Spiritual & trekking hub town. Hotels available."},
+{name:"Rudraprayag", desc:"Confluence of Alaknanda & Mandakini rivers. Hotels available."},
+{name:"Devprayag", desc:"Origin point of River Ganga. Hotels available."},
+{name:"Adi Badri", desc:"Ancient temple complex of Vishnu. Hotels available."},
+{name:"Kotdwar", desc:"Gateway to Garhwal region. Hotels available."},
+{name:"Lohaghat", desc:"Peaceful hill town in Champawat. Hotels available."}
+];
+
+places.forEach((place,i)=>{
+document.write(`
+<div class="card">
+<img src="https://source.unsplash.com/600x400/?${place.name},uttarakhand&sig=${i}">
+<div class="card-content">
+<h3>${place.name}</h3>
+<p>${place.desc}</p>
+</div>
+</div>
+`);
+});
+</script>
+
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<p>Call or WhatsApp us for bookings</p>
+<p><b>📞 +91 8679490106</b></p>
+</section>
+
+<a href="tel:+918679490106" class="call">📞</a>
+<a href="https://wa.me/918679490106" class="whatsapp">💬</a>
+
+<footer>
+<p>© 2026 HIMyatraa Tours & Travels | Designed by Pradeep</p>
+</footer>
+
+</body>
+</html>
